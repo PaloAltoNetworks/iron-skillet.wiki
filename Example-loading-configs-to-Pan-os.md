@@ -13,13 +13,28 @@ A python Ordered Dictionary is used to show the config load order. The key is th
 
 With the xpath, snippet, and load order various tools can be used to add configuration using the API.
 
-## Using CURL to configure the device
+## Using pan-python to load snippets from a unix/linux shell
 
-The API is based on simple http calls with associated data. The foundation of the url is **'https://{{ IP address }}/api**
+Pan-python provides a simple command-line model to use the API. The same xpath-snippet model is used to add configuration elements.
 
-Curl allows for a command line wrapper to make the http call. The syntax looks like:
+[pan-python repo](https://github.com/kevinsteves/pan-python)
 
-_curl_ -k -d 'type=config&action=set&xpath=**{{ xpath }}**&key={{ api-key }}' 'https://192.168.55.5/api/'
+Training for pan-python include the initial install and getting the api key are found here:
 
+[pan-python api lab](http://api-lab.paloaltonetworks.com)
+
+
+pan-python full syntax for loading a config element:
+
+{{ ip address }} is the device ip address
+{{ api-key }} is the user/device specific api key
+{{ filename }} is the xml snippet to be loaded
+{{ xpath }} is the xpath specific to the config element
+
+_panxapi.py_ -h {{ ip address }} -K {{ api-key }} -S {{ filename.xml }} "{{ xpath }}"
+
+For example, to load the tag.xml file to ip address 192.168.55.10 and api-key: 12345 would be:
+
+_panxapi.py_ -h 192.168.55.10 -K 12345 -S tag.xml "/config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag"
 
        
