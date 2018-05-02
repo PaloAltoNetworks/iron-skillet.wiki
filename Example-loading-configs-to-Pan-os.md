@@ -24,12 +24,16 @@ Training for pan-python include the initial install and getting the api key are 
 [pan-python api lab](http://api-lab.paloaltonetworks.com)
 
 
-pan-python full syntax for loading a config element:
+### pan-python full syntax for loading a config element
 
 {{ ip address }} is the device ip address
+
 {{ api-key }} is the user/device specific api key
+
 {{ filename }} is the xml snippet to be loaded
+
 {{ xpath }} is the xpath specific to the config element
+
 
 _panxapi.py_ -h {{ ip address }} -K {{ api-key }} -S {{ filename.xml }} "{{ xpath }}"
 
