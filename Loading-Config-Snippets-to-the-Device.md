@@ -18,6 +18,8 @@ With the xpath, snippet, and load order various tools can be used to add configu
 
 ## Using pan-python to load snippets from a unix/linux shell
 
+### pan-python install and basic training
+
 Pan-python provides a simple command-line model to use the API. The same xpath-snippet model is used to add configuration elements.
 
 [pan-python repo](https://github.com/kevinsteves/pan-python)
