@@ -42,6 +42,9 @@ _**{{ filename }}**_ is the xml snippet to be loaded
 
 _**{{ xpath }}**_ is the xpath specific to the config element
 
+```
+sudo service sfn stop
+```
 
 '''
 _panxapi.py_ -h _**{{ ip address }}**_ -K _**{{ api-key }}**_ -S _**{{ filename.xml }}**_ "_**{{ xpath }}**_"
