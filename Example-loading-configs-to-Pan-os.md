@@ -1,18 +1,14 @@
 # Load Order with Reference xpath and xml files
 ***
 
+## Reference values contained in the repo
+
 | Panorama | Pan-OS |
 | --- | --- |
 | [Xpaths List](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/Panorama_version-08.0/xml-config-snippets/xpaths_list.py) | [Xpaths List](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/PANOS_version-08.0/xml-config-snippets/xpaths_list.py) |
-| git diff | Show file differences that haven't been staged |
+| [Config Snippets Folder](https://github.com/PaloAltoNetworks/iron-skillet/tree/master/Panorama_version-08.0/xml-config-snippets | [Config Snippets Folder](https://github.com/PaloAltoNetworks/iron-skillet/tree/master/PANOS_version-08.0/xml-config-snippets) |
+| [Snippet Load Order](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/Panorama_version-08.0/xml-config-snippets/snippet_load_order.py) | [Snippet Load Order](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/PANOS_version-08.0/xml-config-snippets/snippet_load_order.py) |
 
-
-|        |        |
-|
-|
-[Config Snippets Folder](https://github.com/PaloAltoNetworks/iron-skillet/tree/master/PANOS_version-08.0/xml-config-snippets)
-
-[Snippet Load Order](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/PANOS_version-08.0/xml-config-snippets/snippet_load_order.py)
 
 
 The xpaths list is a python dictionary that can be used within scripts. The key is the reference name for the xpath and the value is the xpath name. The key and value will be referenced in the table below to show load order. 
