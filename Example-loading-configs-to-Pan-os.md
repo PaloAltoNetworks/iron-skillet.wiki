@@ -1,7 +1,9 @@
 # Load Order with Reference xpath and xml files
 
-[Xpaths List](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/PANOS_version-08.0/xml-config-snippets/xpaths_list.py)
-
+|         Pan-OS                    |         Panorama          |
+|  [Xpaths List](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/PANOS_version-08.0/xml-config-snippets/xpaths_list.py)      |    [Xpaths List](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/Panorama_version-08.0/xml-config-snippets/xpaths_list.py)    |
+|
+|
 [Config Snippets Folder](https://github.com/PaloAltoNetworks/iron-skillet/tree/master/PANOS_version-08.0/xml-config-snippets)
 
 [Snippet Load Order](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/PANOS_version-08.0/xml-config-snippets/snippet_load_order.py)
