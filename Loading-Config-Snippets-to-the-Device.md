@@ -1,5 +1,4 @@
-# Load Order with Reference xpath and xml files
-***
+The repo contains recommended xml snippets in their raw form to be loaded to the device. Below are ways to load these configurations using simple api calls.
 
 ## Reference values contained in the repo
 
