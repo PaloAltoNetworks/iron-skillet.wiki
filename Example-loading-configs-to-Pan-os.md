@@ -23,7 +23,7 @@ Pan-python provides a simple command-line model to use the API. The same xpath-s
 
 [pan-python repo](https://github.com/kevinsteves/pan-python)
 
-Training for pan-python include the initial install and getting the api key are found here:
+Training for pan-python including the initial install into a venv and getting the api key are found here:
 
 [pan-python api lab](http://api-lab.paloaltonetworks.com)
 
