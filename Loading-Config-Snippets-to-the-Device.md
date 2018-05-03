@@ -6,7 +6,7 @@ The repo contains recommended xml snippets in their raw form to be loaded to the
 | --- | --- |
 | [xpaths list](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/Panorama_version-08.0/xml-config-snippets/xpaths_list.py) | [xpaths list](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/PANOS_version-08.0/xml-config-snippets/xpaths_list.py) |
 | [config snippets folder](https://github.com/PaloAltoNetworks/iron-skillet/tree/master/Panorama_version-08.0/xml-config-snippets) | [config snippets folder](https://github.com/PaloAltoNetworks/iron-skillet/tree/master/PANOS_version-08.0/xml-config-snippets) |
-| [snippet load order](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/Panorama_version-08.0/xml-config-snippets/snippet_load_order.py) | snippet load order](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/PANOS_version-08.0/xml-config-snippets/snippet_load_order.py) |
+| [snippet load order](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/Panorama_version-08.0/xml-config-snippets/snippet_load_order.py) | [snippet load order](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/PANOS_version-08.0/xml-config-snippets/snippet_load_order.py) |
 
 
 
