@@ -26,19 +26,20 @@ Training for pan-python include the initial install and getting the api key are 
 
 ### pan-python full syntax for loading a config element
 
-{{ ip address }} is the device ip address
+_**{{ ip address }}**_ is the device ip address
 
-{{ api-key }} is the user/device specific api key
+_**{{ api-key }}**_ is the user/device specific api key
 
-{{ filename }} is the xml snippet to be loaded
+_**{{ filename }}**_ is the xml snippet to be loaded
 
-{{ xpath }} is the xpath specific to the config element
+_**{{ xpath }}**_ is the xpath specific to the config element
 
 
-_panxapi.py_ -h {{ ip address }} -K {{ api-key }} -S {{ filename.xml }} "{{ xpath }}"
+_panxapi.py_ -h _**{{ ip address }}**_ -K _**{{ api-key }}**_ -S _**{{ filename.xml }}**_ "_**{{ xpath }}**_"
 
 For example, to load the tag.xml file to ip address 192.168.55.10 and api-key: 12345 would be:
 
 _panxapi.py_ -h 192.168.55.10 -K 12345 -S tag.xml "/config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag"
 
-       
+NOTE: Based on your pan-python install and use of .panrc you may not require the -h and -K elements and install only have to reference the xpath and filename.
+ 
