@@ -10,9 +10,11 @@ The repo contains recommended xml snippets in their raw form to be loaded to the
 
 
 
-The xpaths list is a python dictionary that can be used within scripts. The key is the reference name for the xpath and the value is the xpath name. The key and value will be referenced in the table below to show load order. 
+* **xpaths list:** a python dictionary that can be used within scripts. The key is the reference name for the xpath and the value is the xpath name. The key and value will be referenced in the table below to show load order. 
 
-A python Ordered Dictionary is used to show the config load order. The key is the xpath name and the value is the config snippet file name.Load order is critical since some configuration elements like security rules rely on predefined objects such as EDLs, logging profiles, and security profiles.
+* **config snippets folder:** set of xml files named according to config element; referenced as the value in the snippet load order dictionary
+
+* **snippet load order:** A python Ordered Dictionary used to show the config load order. The key is the xpath name from the xpaths list and the value is the config snippet file name. Load order is critical since some configuration elements like security rules rely on predefined objects such as EDLs, logging profiles, and security profiles.
 
 With the xpath, snippet, and load order various tools can be used to add configuration using the API.
 
