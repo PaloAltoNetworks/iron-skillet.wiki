@@ -43,7 +43,9 @@ _**{{ filename }}**_ is the xml snippet to be loaded
 _**{{ xpath }}**_ is the xpath specific to the config element
 
 
+'''
 _panxapi.py_ -h _**{{ ip address }}**_ -K _**{{ api-key }}**_ -S _**{{ filename.xml }}**_ "_**{{ xpath }}**_"
+'''
 
 For example, to load the tag.xml file to ip address 192.168.55.10 and api-key: 12345 would be:
 
