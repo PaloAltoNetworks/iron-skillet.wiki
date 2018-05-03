@@ -1,8 +1,11 @@
 # Load Order with Reference xpath and xml files
-
-|_______-Pan-OS_________|___________Panorama____________|
-
 ***
+
+| Command | Description |
+| --- | --- |
+| git status | List all new or modified files |
+| git diff | Show file differences that haven't been staged |
+
 
 |  [Xpaths List](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/PANOS_version-08.0/xml-config-snippets/xpaths_list.py)      |    [Xpaths List](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/Panorama_version-08.0/xml-config-snippets/xpaths_list.py)    |
 |
