@@ -2,7 +2,6 @@ The repo contains recommended xml snippets in their raw form to be loaded to the
 
 ## Reference values contained in the repo
 
-https://github.com/PaloAltoNetworks/iron-skillet/blob/master/docs/panorama_xpaths_list.py
 
 | Panorama | Pan-OS |
 | --- | --- |
