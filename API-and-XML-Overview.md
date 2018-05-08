@@ -1,9 +1,9 @@
-# The Panorama/PANOS API - XML
+# The Panorama/PAN-OS API - XML
 
 ## API Overview
 For extended reading about the API, you can access the documentation for 8.1 here:
 
-[pan-os 8.1 API Reference](https://www.paloaltonetworks.com/documentation/81/pan-os/xml-api)
+[PAN-OS 8.1 API Reference](https://www.paloaltonetworks.com/documentation/81/pan-os/xml-api)
 
 The configuration file and api calls are XML specific. XML is based on XML nodes with the xpath specifying the node in the tree to be referenced. Thus in order to use the API, two configuration items are needed:
 
@@ -16,7 +16,7 @@ Along with these two items, the IP address of the device and a user-based API ar
 ## Reference values contained in the repo
 
 
-| Panorama | Pan-OS |
+| Panorama | PAN-OS |
 | --- | --- |
 | [xpaths list](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/docs/panorama_xpaths_list.py) | [xpaths list](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/docs/panos_xpaths_list.py) |
 | [config snippets folder](https://github.com/PaloAltoNetworks/iron-skillet/tree/master/Panorama_version-08.0/xml-config-snippets) | [config snippets folder](https://github.com/PaloAltoNetworks/iron-skillet/tree/master/PANOS_version-08.0/xml-config-snippets) |
