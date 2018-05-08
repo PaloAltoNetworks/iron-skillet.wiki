@@ -1,4 +1,4 @@
-# The Panorama/PAN-OS API - XML
+# The Panorama/PAN-OS API and XML
 
 ## API Overview
 For extended reading about the API, you can access the documentation for 8.1 here:
