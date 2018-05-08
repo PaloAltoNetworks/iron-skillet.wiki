@@ -9,8 +9,9 @@ Training for pan-python including the initial install and getting the device api
 
 [pan-python api lab](http://api-lab.paloaltonetworks.com)
 
-Before using pan-python, it helps to be familiar with the xpaths used in the template along with the configuration load order. 
-[xpath and load order[(https://github.com/PaloAltoNetworks/iron-skillet/wiki/Panorama-PAN-OS-API-Overview)
+Before using pan-python, it helps to be familiar with the xpaths used in the template along with the configuration load order. These provide the foundation for the xpath and element references in the examples below.
+
+[xpath and load order](https://github.com/PaloAltoNetworks/iron-skillet/wiki/Panorama-PAN-OS-API-Overview)
 
 ## pan-python full syntax for loading a config element
 
