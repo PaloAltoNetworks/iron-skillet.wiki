@@ -30,6 +30,4 @@ Along with these two items, the IP address of the device and a user-based API ar
 
 * snippet load order: A python Ordered Dictionary used to show the config load order. The key is the xpath name from the xpaths list and the value is the config snippet file name. Load order is critical since some configuration elements like security rules rely on predefined objects such as EDLs, logging profiles, and security profiles.
 
-With the xpath, snippet, and load order various tools can be used to add configuration using the API.
-
-All configuration examples in the wiki will use action=set.
+With the xpath, snippet, and load order various tools such as pan-python, curl, and postman can be used to add configuration using the API. Other tools such as Ansible and Terraform use the same concept but have their own template format to create playbooks and responders.
