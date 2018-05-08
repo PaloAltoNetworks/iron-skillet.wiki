@@ -21,7 +21,7 @@ _**{{ xpath }}**_ is the xpath specific to the config element
 
 
 ```
-panxapi.py -h _**{{ ip address }}**_ -K _**{{ api-key }}**_ -S _**{{ filename.xml }}**_ "_**{{ xpath }}**_"
+panxapi.py -h {{ ip address }} -K {{ api-key }} -S {{ filename.xml }} "{{ xpath }}"
 ```
 
 For example, to load the tag.xml file to ip address 192.168.55.10 and api-key: 12345 would be:
