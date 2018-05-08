@@ -1,4 +1,3 @@
-# Pan-Python Install and Basic Training
 
 ## pan-python overview
 Pan-python provides a simple command-line model to use the Panorama/PAN-OS API. It leverages the standard xml xpath+element model to push configuration changes to the device. The GitHub repo is found here:
