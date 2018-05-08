@@ -1,4 +1,4 @@
-# The Palo Alto Networks Panorama/PANOS API - XML
+# The Panorama/PANOS API - XML
 
 ## API Overview
 For extended reading about the API, you can access the documentation for 8.1 here:
