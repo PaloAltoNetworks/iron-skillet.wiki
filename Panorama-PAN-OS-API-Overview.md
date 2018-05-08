@@ -3,7 +3,7 @@
 ## API Overview
 For extended reading about the API, you can access the documentation for 8.1 here:
 
-[PAN-OS 8.1 API Reference](https://www.paloaltonetworks.com/documentation/81/pan-os/xml-api)
+[PAN-OS API Reference](https://www.paloaltonetworks.com/documentation/81/pan-os/xml-api)
 
 The configuration file and api calls are XML specific. XML is based on XML nodes with the xpath specifying the node in the tree to be referenced. Thus in order to use the API, two configuration items are needed:
 
