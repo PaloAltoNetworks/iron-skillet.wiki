@@ -68,10 +68,10 @@ This uses an aggregate template loading module with multiple configuration eleme
 | xpath suffix | description |
 | --- | --- |
 | panorama system | panorama specific dynamic updates, dns and ntp server settings |
-| panorama settings | 
+| panorama settings | enable reporting on groups and sharing of unused objects |
 | panorama log settings | syslog/email profiles and system, configuration logging |
 | template | test template configuration with device settings and zone profile |
-| device-group | test device-group with ???
+| device-group | reports, report groups, and email scheduler |
 | shared | profile object, rules, and other device-group 'top of tree' items |
 | log collector | settings for Panorama when used as a log collector |
 
