@@ -4,6 +4,15 @@ The configuration file uses the xml format. Therefore each configuration element
 
 Using this concept, a template configuration file can be imported into Panorama or the firewall with only the referenced elements merged into the existing configuration. This is more modular than loading a full configuration file that replaces the existing configuration.
 
+The syntax used for loading the templates is:
+
+'''
+load config partial from {{filename}} from-xpath {{xpath}} to-xpath {{xpath}} mode merge
+'''
+
+where {{filename}} is the xml file loaded into the device and {{xpath}} denote what part of the configuration is being merged.
+
+
 ## Importing the Day One configuration into the firewall using the GUI
 
 1. Log into the firewall and click on the _**Device**_ tab
@@ -49,7 +58,10 @@ You can paste multiple items. The system will pause during each load config part
 | load config partial from firewall_day_one_0.91.xml from-xpath /config/shared/reports to-xpath /config/shared/reports mode merge |
 | load config partial from firewall_day_one_0.91.xml from-xpath /config/shared/report-group to-xpath /config/shared/report-group mode merge |
 | load config partial from firewall_day_one_0.91.xml from-xpath /config/shared/email-scheduler to-xpath /config/shared/email-scheduler mode merge|
+| |
 
 ## Configuration Elements Load Order Explained
+Each xpath in the load config partial gives an indication of each element loaded. Below is a simple explanation of the configuration elements.
+
 
 
