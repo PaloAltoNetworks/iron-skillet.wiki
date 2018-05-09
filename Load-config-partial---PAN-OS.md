@@ -27,9 +27,10 @@ Using this concept, a template configuration file can be imported into Panorama 
 
 ## load config partial commands
 
-load config partial from firewall_day_one_0.91.xml from-xpath /config/shared/log-settings to-xpath /config/shared/log-settings mode merge
-
-load config partial from firewall_day_one_0.91.xml from-xpath /config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag to-xpath /config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag mode merge
+|load config partial from firewall_day_one_0.91.xml from-xpath /config/shared/log-settings to-xpath /config/shared/log-settings mode merge|
+| |
+|load config partial from firewall_day_one_0.91.xml from-xpath /config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag to-xpath /config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag mode merge|
+| |
 
 
 | Element | load config partial CLI |
