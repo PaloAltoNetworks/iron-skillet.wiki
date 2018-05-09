@@ -12,6 +12,13 @@ load config partial from {{filename}} from-xpath {{xpath}} to-xpath {{xpath}} mo
 
 where {{filename}} is the xml file loaded into the device and {{xpath}} denotes what part of the configuration is being merged from the day one file to the candidate configuration.
 
+## Edit the configuration xml file
+
+Load config partial will merge the configuration elements. However, there are parts of the configuration such as the management configuration interface that will be specific to each device.
+
+The template uses {{ text }} markers in the config file to denote values that MUST be changed. During a commit, the device will show an error with the {{ text }} values in the error message.
+
+It is recommended that the configuration elements with the {{ text }} areas be modified to match the desired device settings or are removed from the configuration file before importing.
 
 ## Importing the Day One configuration: GUI
 
@@ -80,4 +87,3 @@ Each xpath in the load config partial gives an indication of each element loaded
 | email scheduler | email schedule for report groups |
 
 Specific details about each configuration element in the template is found in the docs folder.
-
