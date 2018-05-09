@@ -10,7 +10,7 @@ The syntax used for loading the templates is:
 load config partial from {{filename}} from-xpath {{xpath}} to-xpath {{xpath}} mode merge
 ```
 
-where {{filename}} is the xml file loaded into the device and {{xpath}} denote what part of the configuration is being merged.
+where {{filename}} is the xml file loaded into the device and {{xpath}} denotes what part of the configuration is being merged from the day one file to the candidate configuration.
 
 
 ## Importing the Day One configuration into the firewall using the GUI
@@ -61,7 +61,23 @@ You can paste multiple items. The system will pause during each load config part
 | |
 
 ## Configuration Elements Load Order Explained
-Each xpath in the load config partial gives an indication of each element loaded. Below is a simple explanation of the configuration elements.
+Each xpath in the load config partial gives an indication of each element loaded. Below is a simple explanation of the configuration elements with key items in the xml load.
 
+| xpath suffix | description |
+| --- | --- |
+| log settings | syslog/email profiles and system, configuration logging |
+| tag | referenced tags used in security rules |
+| system | dynamic updates, dns and ntp server settings |
+| setting | Wildfire max file sizes, disable log suppression |
+| address | named references for sinkholes values used in security rules |
+| external list | EDLs referenced in security rules, eg. IPv4/v6 bogons |
+| profiles | Threat, URL Filtering, Wildfire, and decryption profile configurations |
+| profile-group | Group settings for the security profiles, eg. Inbound, Outbound, Alert-All |
+| rulebase | template security and decryption rules |
+| zone protection | recommended zone protection profile |
+| reports | traffic and threat reports |
+| report groups | grouping of reports for viewing and scheduling |
+| email scheduler | email schedule for report groups |
 
+Specific details about each configuration element in the template is found in the docs folder.
 
