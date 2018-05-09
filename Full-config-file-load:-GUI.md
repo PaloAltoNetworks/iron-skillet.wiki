@@ -33,3 +33,6 @@ _**NOTE:**_ You can perform a _**Save named configuration snapshot**_ as backup 
 
 3. Once loaded use the GUI to verify the configuration elements have been loaded then _**commit**_
 
+NOTE: As referenced above, you may see {{ text }} related errors during the commit. If this happens, you will need to edit the pre-imported xml file and then repeat the steps above to import, load, and commit the configuration.
+
+
