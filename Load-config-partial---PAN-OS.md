@@ -12,7 +12,7 @@ Using this concept, a template configuration file can be imported into Panorama 
 
 3. Click on the _**Operations**_ tab
 
-_**NOTE:**_ You can perform a Save named configuration snapshot as backup prior to loading the new configuration
+_**NOTE:**_ You can perform a _**Save named configuration snapshot**_ as backup prior to loading the new configuration
 
 4. Then _**Import the Name Configuration File**_ choosing the day one config xml file
 
