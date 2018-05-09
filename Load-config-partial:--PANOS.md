@@ -23,7 +23,7 @@ where {{filename}} is the xml file loaded into the device and {{xpath}} denotes 
 
 _**NOTE:**_ You can perform a _**Save named configuration snapshot**_ as backup prior to loading the new configuration
 
-4. Then _**Import the Name Configuration File**_ choosing the day one config xml file
+4. Then _**Import named configuration snapshot**_ choosing the day one config xml file
 
 
 ## Loading the configuration elements from the PAN-OS command line
