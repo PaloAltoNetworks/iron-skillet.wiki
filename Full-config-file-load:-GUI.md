@@ -22,16 +22,12 @@ The template uses {{ text }} markers in the config file to denote values that MU
 
 _**NOTE:**_ You can perform a _**Save named configuration snapshot**_ as backup prior to loading the new configuration
 
-4. Then _**Import the Name Configuration File**_ choosing the day one config xml file
+4. Then _**Import the Name Configuration Snapshot**_ choosing the day one config xml file
 
 
-## Loading the configuration elements from the PAN-OS command line
+## Loading and committing the configuration as the candidate configuration
 
-1. Log into the PAN-OS command line
+1._**Load the Named Configuration Snapshot**_ choosing the day one config xml file
 
-2. Enter configure to go into configuration mode
-
-3. Paste in each of the _**load config partial**_ commands, in order
-
-4. Once complete use the GUI to verify the configuration elements have been loaded then _**commit**_
+2. Once complete use the GUI to verify the configuration elements have been loaded then _**commit**_
 
