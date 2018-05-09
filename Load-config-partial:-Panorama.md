@@ -1,5 +1,8 @@
 # Using load config partial
 
+# This is a placeholder with PANOS content 
+# Will modifying the text and load list with Panorama xpaths
+
 The configuration file uses the xml format. Therefore each configuration element sits in the xml tree and is referenced by its _**xpath**_.
 
 Using this concept, a template configuration file can be imported into Panorama or the firewall with only the referenced elements merged into the existing configuration. This is more modular than loading a full configuration file that replaces the existing configuration.
