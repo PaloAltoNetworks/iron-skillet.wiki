@@ -27,7 +27,7 @@ _**NOTE:**_ You can perform a _**Save named configuration snapshot**_ as backup 
 
 ## Loading and committing the configuration as the candidate configuration
 
-1._**Load the Named Configuration Snapshot**_ choosing the day one config xml file
+1. _**Load the Named Configuration Snapshot**_ choosing the day one config xml file
 
 2. Once complete use the GUI to verify the configuration elements have been loaded then _**commit**_
 
