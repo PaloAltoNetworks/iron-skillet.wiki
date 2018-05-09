@@ -16,9 +16,9 @@ load config partial from {{filename}} from-xpath {{xpath}} to-xpath {{xpath}} mo
 where {{filename}} is the xml file loaded into the device and {{xpath}} denotes what part of the configuration is being merged from the day one file to the candidate configuration.
 
 
-## Importing the Day One configuration into the firewall using the GUI
+## Importing the Day One configuration into Panorama using the GUI
 
-1. Log into the firewall and click on the _**Device**_ tab
+1. Log into Panorama and click on the _**Device**_ tab
 
 2. Select _**Setup**_ in the left nav bar
 
@@ -29,9 +29,9 @@ _**NOTE:**_ You can perform a _**Save named configuration snapshot**_ as backup 
 4. Then _**Import named configuration snapshot**_ choosing the day one config xml file
 
 
-## Loading the configuration elements from the PAN-OS command line
+## Loading the configuration elements from the Panorama command line
 
-1. Log into the PAN-OS command line
+1. Log into the Panorama command line
 
 2. Enter configure to go into configuration mode
 
@@ -42,7 +42,7 @@ _**NOTE:**_ You can perform a _**Save named configuration snapshot**_ as backup 
 
 ## Load config partial commands
 
-Cut-and-paste from the table below into the PAN-OS command line while in configuration mode.
+Cut-and-paste from the table below into the Panorama command line while in configuration mode.
 
 You can paste multiple items. The system will pause during each load config partial, return a status message, then move to the next load. When complete, ensure the final load is entered and a status message received.
 
