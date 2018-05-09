@@ -12,6 +12,8 @@ Using this concept, a template configuration file can be imported into Panorama 
 
 3. Click on the _**Operations**_ tab
 
+_**NOTE:**_ You can perform a Save named configuration snapshot as backup prior to loading the new configuration
+
 4. Then _**Import the Name Configuration File**_ choosing the day one config xml file
 
 
@@ -25,9 +27,14 @@ Using this concept, a template configuration file can be imported into Panorama 
 
 4. Once complete use the GUI to verify the configuration elements have been loaded then _**commit**_
 
-## load config partial commands
 
-| Element | 
+## Load config partial commands
+
+Cut-and-paste from the table below into the PAN-OS command line while in configuration mode.
+
+You can paste multiple items. The system will pause during each load config partial, return a status message, then move to the next load. When complete, ensure the final load is entered and a status message received.
+
+| Command line items | 
 | --- | 
 |load config partial from firewall_day_one_0.91.xml from-xpath /config/shared/log-settings to-xpath /config/shared/log-settings mode merge|
 |load config partial from firewall_day_one_0.91.xml from-xpath /config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag to-xpath /config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag mode merge|
@@ -44,6 +51,5 @@ Using this concept, a template configuration file can be imported into Panorama 
 | load config partial from firewall_day_one_0.91.xml from-xpath /config/shared/email-scheduler to-xpath /config/shared/email-scheduler mode merge|
 
 ## Configuration Elements Load Order Explained
-
 
 
