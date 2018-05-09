@@ -6,9 +6,9 @@ Using this concept, a template configuration file can be imported into Panorama 
 
 The syntax used for loading the templates is:
 
-'''
+```
 load config partial from {{filename}} from-xpath {{xpath}} to-xpath {{xpath}} mode merge
-'''
+```
 
 where {{filename}} is the xml file loaded into the device and {{xpath}} denote what part of the configuration is being merged.
 
