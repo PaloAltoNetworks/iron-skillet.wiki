@@ -1,4 +1,4 @@
-# How to load the template using 'load config partial' from the PAN-OS CLI
+# Using load config partial
 
 The configuration file uses the xml format. Therefore each configuration element sits in the xml tree and is referenced by its _**xpath**_.
 
