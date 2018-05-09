@@ -13,7 +13,7 @@ load config partial from {{filename}} from-xpath {{xpath}} to-xpath {{xpath}} mo
 where {{filename}} is the xml file loaded into the device and {{xpath}} denotes what part of the configuration is being merged from the day one file to the candidate configuration.
 
 
-## Importing the Day One configuration into the firewall using the GUI
+## Importing the Day One configuration
 
 1. Log into the firewall and click on the _**Device**_ tab
 
