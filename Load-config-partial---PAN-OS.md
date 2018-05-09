@@ -1,0 +1,39 @@
+# How to load the template using 'load config partial' from the PAN-OS CLI
+
+The configuration file uses the xml format. Therefore each configuration element sits in the xml tree and is referenced by its _**xpath**_.
+
+Using this concept, a template configuration file can be imported into Panorama or the firewall with only the referenced elements merged into the existing configuration. This is more modular than loading a full configuration file that replaces the existing configuration.
+
+## Importing the Day One configuration into the firewall using the GUI
+
+1. Log into the firewall and click on the _**Device**_ tab
+
+2. Select _**Setup**_ in the left nav bar
+
+3. Click on the _**Operations**_ tab
+
+4. Then _**Import the Name Configuration File**_ choosing the day one config xml file
+
+
+## Loading the configuration elements from the PAN-OS command line
+
+1. Log into the PAN-OS command line
+
+2. Enter configure to go into configuration mode
+
+3. Paste in each of the _**load config partial**_ commands, in order
+
+4. Once complete use the GUI to verify the configuration elements have been loaded then _**commit**_
+
+## load config partial commands
+
+load config partial from firewall_day_one_0.91.xml from-xpath /config/shared/log-settings to-xpath /config/shared/log-settings mode merge
+
+load config partial from firewall_day_one_0.91.xml from-xpath /config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag to-xpath /config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag mode merge
+
+
+| Element | load config partial CLI |
+| --- | --- |
+| shared log settings | load config partial from firewall_day_one_0.91.xml from-xpath /config/shared/log-settings to-xpath /config/shared/log-settings mode merge |
+| tag | load config partial from firewall_day_one_0.91.xml from-xpath /config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag to-xpath /config/devices/entry[@name='localhost.localdomain']/vsys/entry[@name='vsys1']/tag mode merge |
+| [snippet load order](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/docs/panorama_snippet_load_order.py) | [snippet load order](https://github.com/PaloAltoNetworks/iron-skillet/blob/master/docs/panorama_snippet_load_order.py) |
