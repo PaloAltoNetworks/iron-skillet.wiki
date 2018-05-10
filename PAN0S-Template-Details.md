@@ -58,11 +58,11 @@ This section provides templated configurations for general device settings.
 
 General device settings that effect security posture. Found in Device > Setup in the GUI.
 
-*   *   *   X-Forwarded-For: To ensure that attackers can’t read and exploit the XFF values in web request packets that exit the firewall.Wildfire: set optimal file size limits for Wildfire uploads and show verdict responses for grayware, malware and phishing
+*   X-Forwarded-For: To ensure that attackers can’t read and exploit the XFF values in web request packets that exit the firewall.Wildfire: set optimal file size limits for Wildfire uploads and show verdict responses for grayware, malware and phishing
             *   Enable the firewall to use XFF values in policies and in the source user fields of logs
             *   Remove XFF values from outgoing web requests.
 
-*   *   *   Session rematch: the firewall will go through all the existing sessions and apply the new security policy to any matching traffic
+*   Session rematch: the firewall will go through all the existing sessions and apply the new security policy to any matching traffic
         *   Notify User: user should be notified when web-application is blocked; enables the application response page
         *   Log Suppression: disabled to ensure unique log entries even if similar session types
 
@@ -72,7 +72,7 @@ General device settings that effect security posture. Found in Device > Setup in
 
 System configuration settings for dynamic updates and network services (eg. DNS, NTP). 
 
-*   *   *   Update schedule settings: Turn on all telemetry settings; recommended dynamic updates schedule for threats, AV, and Wildfire
+*   Update schedule settings: Turn on all telemetry settings; recommended dynamic updates schedule for threats, AV, and Wildfire
         *   Use SNMPv3
         *   Set default DNS and NTP values
         *   Set timezone to UTC
