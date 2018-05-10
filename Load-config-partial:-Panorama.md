@@ -20,7 +20,7 @@ The template uses {{ text }} markers in the config file to denote values that MU
 
 It is recommended that the configuration elements with the {{ text }} areas be modified to match the desired device settings or are removed from the configuration file before importing.
 
-## Importing the Day One configuration: GUI
+## Import the Day One configuration: GUI
 
 1. Log into Panorama and click on the _**Device**_ tab
 
@@ -33,7 +33,7 @@ _**NOTE:**_ You can perform a _**Save named configuration snapshot**_ as backup 
 4. Then _**Import named configuration snapshot**_ choosing the day one config xml file
 
 
-## Loading the configuration elements: CLI
+## Load the configuration elements: CLI
 
 1. Log into the Panorama command line interface
 
