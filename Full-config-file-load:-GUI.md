@@ -12,7 +12,7 @@ Since this will replace the existing configuration, the user is required to modi
 
 The template uses {{ text }} markers in the config file to denote values that MUST be changed. During a commit, the device will show an error with the {{ text }} values in the error message.
 
-## Importing the configuration file using the GUI
+## Import the configuration file using the GUI
 
 1. Log into the firewall and click on the _**Device**_ tab
 
@@ -25,7 +25,7 @@ _**NOTE:**_ You can perform a _**Save named configuration snapshot**_ as backup 
 4. Then _**Import named configuration snapshot**_ choosing the day one config xml file
 
 
-## Loading and committing the configuration
+## Load and commit the configuration
 
 1. Still under the _**Operations**_ tab, use _**Load named configuration snapshot**_ choosing the day one config xml file
 
