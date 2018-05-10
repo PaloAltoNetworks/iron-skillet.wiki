@@ -1,26 +1,17 @@
-Project IronSkillet : PAN-0S - v8.0 and v8.1  
-
-1.  [Project IronSkillet](index.html)
-2.  [Project IronSkillet - Configuration Templates](Project-IronSkillet---Configuration-Templates_31421113.html)
-3.  [Configuration Snippets](Configuration-Snippets_35659935.html)
-
-Project IronSkillet : PAN-0S - v8.0 and v8.1
-============================================
-
+# Project IronSkillet : PAN-0S - v8.0 and v8.1  
 
 The configuration snippet descriptions and the associated GitHub repository link for each xml snippet.
 
-Instructions for Loading Templates
+_**Instructions for Loading Templates**_
 
 This document provides details about what's in each template element but does not provide application support or instruction for loading and using the templates. The [Iron-Skillet GitHub repository wiki](https://github.com/PaloAltoNetworks/iron-skillet/wiki) for this project does contain a short list of methods for loading templates in Panorama or a PAN-OS device.
 
-For Non-Panorama Device Only
+_**For Non-Panorama Device Only**_
 
 This document and associated config links, xpaths references, and load order are specific to non-Panorama device configuration. A companion document is used to cover the Panorama PANOS configuration
 
 * * *
 
-/*<!\[CDATA\[*/ div.rbtoc1525986816066 {padding: 0px;} div.rbtoc1525986816066 ul {list-style: disc;margin-left: 0px;} div.rbtoc1525986816066 li {margin-left: 0px;padding-left: 0px;} /*\]\]>*/
 
 *   [GENERAL DEVICE CONFIGURATION](#PAN-0S-v8.0andv8.1-GENERALDEVICECONFIGURATION)
     *   [Security-related Device Settings](#PAN-0S-v8.0andv8.1-Security-relatedDeviceSettings)
