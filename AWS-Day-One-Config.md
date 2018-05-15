@@ -1,5 +1,6 @@
-# AWS Config File
+# Loading templates into AWS
 
+Loading into AWS requires a minor variation of the full config file to element commit conflicts due to the device system settings for the management interface. All of the security elements are still provided without the management interface elements.
 
 ## AWS Config File
 
