@@ -1,15 +1,5 @@
-<span>PAN-0S - v8.0 and v8.1</span>
-===========================================================================
-
-Created by <span class="author"> Scott Shoaf</span>, last modified on
-May 10, 2018
-
- 
-
 The configuration snippet descriptions and the associated GitHub
 repository link for each xml snippet.
-
- 
 
 Instructions for Loading Templates
 
