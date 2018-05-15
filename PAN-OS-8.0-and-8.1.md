@@ -1,9 +1,4 @@
-1.  [Project IronSkillet](index.html)
-2.  [Project IronSkillet - Configuration
-    Templates](Project-IronSkillet---Configuration-Templates_31421113.html)
-3.  [Configuration Snippets](Configuration-Snippets_35659935.html)
-
-<span id="title-text"> Project IronSkillet : PAN-0S - v8.0 and v8.1 </span>
+<span>PAN-0S - v8.0 and v8.1</span>
 ===========================================================================
 
 Created by <span class="author"> Scott Shoaf</span>, last modified on
